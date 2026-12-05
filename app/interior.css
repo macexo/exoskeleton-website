@@ -15,7 +15,6 @@
 .page-hero-description { max-width: 490px; margin-top: clamp(18px, 3.1svh, 27px); color: #b1b1a6; font-size: 17px; line-height: 1.75; }
 .page-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 30px; }
 .page-hero-image { position: relative; width: 100%; aspect-ratio: 1.02; min-width: 0; min-height: min(430px, 50svh); overflow: hidden; background: #1c1e17; }
-.page-hero-image > img { filter: saturate(.72); }
 .page-hero-image figcaption { position: absolute; inset: auto 0 0; padding: 55px 22px 20px; background: linear-gradient(transparent, #0a0a09c9); color: #e3e2d7; font: 12px/1.6 var(--font-mono), monospace; }
 .page-hero--wide .page-hero-layout { display: flex; flex-direction: column; align-items: stretch; gap: clamp(28px, 5svh, 45px); }
 .page-hero--wide .page-hero-copy { display: grid; grid-template-columns: 1.4fr 1fr; gap: 0 64px; }
@@ -154,7 +153,7 @@
 .competition-photo-grid > figure:first-child { grid-column: span 2; grid-row: span 2; }
 .competition-photo-grid > figure > button { width: 100%; position: relative; aspect-ratio: 4/3; overflow: hidden; display: block; background: #1b1c15; }
 .competition-photo-grid > figure:first-child > button { aspect-ratio: 1; }
-.competition-photo-grid img { transition: transform .4s; filter: saturate(.78); }
+.competition-photo-grid img { transition: transform .4s; }
 .competition-photo-grid button:hover img, .competition-photo-grid button:focus-visible img { transform: scale(1.025); }
 .photo-expand { position: absolute; right: 12px; bottom: 12px; display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid #ffffff66; background: #0a0a09cc; color: #e3d1a4; font-size: 22px; }
 .competition-photo-grid figcaption { margin-top: 14px; font-size: 14px; line-height: 1.65; color: #aaa99f; }
