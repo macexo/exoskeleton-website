@@ -10,7 +10,7 @@ export default function Hero() {
         <Image
           src="/ace_2026/IMG_4369.jpg"
           alt="A McMaster pilot navigating a balance obstacle in the powered exoskeleton at ACE 2026, with teammates alongside."
-          fill priority sizes="(max-width: 760px) 150vw, 100vw" quality={90}
+          fill priority sizes="(max-width: 760px) 150vw, 100vw" quality={95}
           className="object-cover"
         />
       </div>

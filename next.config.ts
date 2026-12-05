@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     // Prefer WebP over AVIF: Next.js scales AVIF quality by 50/80 at effort 3,
     // which visibly softens faces and fine hardware detail on photography.
     formats: ["image/webp"],
-    qualities: [75, 85, 90],
+    qualities: [75, 85, 90, 95],
   },
   async redirects() {
     // The three /recruiting/<subteam> pages duplicated /design/<subteam>
