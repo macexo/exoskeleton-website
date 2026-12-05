@@ -62,7 +62,7 @@ export default function Header() {
     <header className={`site-header ${scrolled || menuOpen ? "is-solid" : ""}`}>
       <div className="home-container header-inner">
         <Link href="/" className="site-brand" aria-label="McMaster Exoskeleton — home">
-          <Image src="/exo_logo_gold_black.png" alt="" width={60} height={60} priority />
+          <Image src="/exo_logo_gold_black.png" alt="" width={96} height={96} quality={90} priority />
           <span>MCMASTER<strong>EXOSKELETON</strong></span>
         </Link>
         <nav className="desktop-nav" aria-label="Main">
