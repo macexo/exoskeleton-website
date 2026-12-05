@@ -28,7 +28,7 @@ export default function HomeSystems() {
   return (
     <div className="systems-layout">
       <figure className="systems-photo">
-        <Image src="/design/suit-leg.jpg" alt="The McMaster exoskeleton worn by a pilot, showing its waist electronics, wiring and powered leg joints." fill sizes="(max-width: 760px) 100vw, 40vw" className="object-cover" />
+        <Image src="/design/suit-leg.jpg" alt="The McMaster exoskeleton worn by a pilot, showing its waist electronics, wiring and powered leg joints." fill sizes="(max-width: 760px) 100vw, 45vw" quality={90} className="object-cover" />
         <span className="photo-index">EXO / 2026</span>
         <span className="system-marker" style={{ left: `${system.x}%`, top: `${system.y}%` }} aria-hidden="true"><span>+</span></span>
         <figcaption><span>{String(active + 1).padStart(2, "0")} / {system.label}</span><span>Actual team hardware</span></figcaption>

@@ -30,7 +30,7 @@ export default function PageHero({
               {actions && <div className="page-actions">{actions}</div>}
             </div>
             {image && <figure className="page-hero-image">
-              <Image src={image} alt={imageAlt} fill priority sizes={variant === "wide" ? "100vw" : "(max-width: 760px) 100vw, 50vw"} className="object-cover" style={{ objectPosition: focal }} />
+              <Image src={image} alt={imageAlt} fill priority sizes={variant === "wide" ? "100vw" : "(max-width: 760px) 125vw, 80vw"} quality={90} className="object-cover" style={{ objectPosition: focal }} />
               {imageCaption && <figcaption>{imageCaption}</figcaption>}
             </figure>}
           </div>

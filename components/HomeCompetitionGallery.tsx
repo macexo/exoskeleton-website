@@ -32,7 +32,8 @@ export default function HomeCompetitionGallery() {
           src={photo.src}
           alt={photo.alt}
           fill
-          sizes="(max-width: 760px) 100vw, 55vw"
+          sizes="(max-width: 760px) 100vw, 65vw"
+          quality={90}
           className="object-cover"
         />
         <span className="photo-index">ACE 2026 / McMaster</span>
