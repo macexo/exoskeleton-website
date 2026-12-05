@@ -77,7 +77,8 @@ export default function SuitExplorer() {
                 src="/design/suit-leg.jpg"
                 alt="The McMaster exoskeleton worn outdoors, showing its waist module, hip and knee actuators, wiring and leg structure."
                 fill
-                sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) 45vw, 34vw"
+                sizes="(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 40vw"
+                quality={90}
               />
               <svg className="suit-regions" viewBox={SUIT_PHOTO_VIEWBOX} fill="none" aria-hidden="true">
                 <defs>

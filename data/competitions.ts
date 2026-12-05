@@ -103,12 +103,12 @@ export const ACE_RESULTS: AceYear[] = [
       "Our first year competing at ACE. The team built a functional exoskeleton in just five months and placed 5th overall, against schools that had been at it far longer.",
     gallery: [
       {
-        src: "/ace_2025/full_suit_image.png",
+        src: "/ace_2025/full_suit_image.jpg",
         alt: "The complete 2025 exoskeleton worn by a pilot, showing the back-mounted control pack and powered leg structure.",
         position: "object-[55%_center]",
       },
       {
-        src: "/ace_2025/juan_stair_climb.png",
+        src: "/ace_2025/juan_stair_climb.jpg",
         alt: "A pilot climbing stairs in the exoskeleton during the stair climbing event.",
       },
       {
@@ -116,7 +116,7 @@ export const ACE_RESULTS: AceYear[] = [
         alt: "A pilot navigating the obstacle course in the exoskeleton.",
       },
       {
-        src: "/ace_2025/dylan_presenting.png",
+        src: "/ace_2025/dylan_presenting.jpg",
         alt: "A team member presenting the exoskeleton design to competition judges.",
       },
       {
@@ -124,7 +124,7 @@ export const ACE_RESULTS: AceYear[] = [
         alt: "Team members working on the suit in the pit area between events.",
       },
       {
-        src: "/ace_2025/all_pilots_ace.png",
+        src: "/ace_2025/all_pilots_ace.jpg",
         alt: "All ACE 2025 pilots together at the competition.",
       },
     ],

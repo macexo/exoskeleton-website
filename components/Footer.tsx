@@ -30,6 +30,7 @@ export default function Footer() {
                 alt="McMaster Exoskeleton"
                 width={180}
                 height={72}
+                quality={90}
                 className="h-14 w-auto"
               />
             </Link>

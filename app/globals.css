@@ -183,7 +183,7 @@
    It fills the first screen, with the copy centred above the stats. */
 .home-hero { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; background: #0a0a09; }
 .hero-photograph { position: absolute; right: 0; top: 0; bottom: 0; width: 76%; z-index: -3; }
-.hero-photograph img { object-position: 54% 52%; filter: saturate(.63); }
+.hero-photograph img { object-position: 54% 52%; }
 .hero-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, #0a0a09 0%, #0a0a09fa 25%, #0a0a09cc 38%, #0a0a0940 61%, #0a0a090a 100%), linear-gradient(0deg, #0a0a09 0%, #0a0a0938 24%, transparent 65%, #0a0a094d 100%); }
 .hero-inner { position: relative; flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; padding-top: clamp(124px, 16.5svh, 168px); padding-bottom: clamp(120px, 16svh, 164px); }
 .hero-copy { max-width: 610px; }
@@ -220,7 +220,6 @@
 .engineering-section { background: #13140f; }
 .systems-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 95px; align-items: start; }
 .systems-photo { position: relative; aspect-ratio: 3/4; width: 100%; overflow: hidden; background: #24241b; }
-.systems-photo > img { filter: saturate(.65) brightness(.83); }
 .photo-index { position: absolute; top: 20px; left: 20px; padding: 7px 10px; background: #11120fd9; color: #eceade; font-family: var(--font-mono), monospace; font-size: 12px; }
 .systems-photo figcaption { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-between; gap: 18px; padding: 50px 20px 20px; font-family: var(--font-mono), monospace; font-size: 12px; background: linear-gradient(transparent, #0a0a09dc); }
 .systems-photo figcaption > span:last-child { color: #b9b9ad; }
@@ -249,7 +248,6 @@
 .competition-result > div > span { font-family: var(--font-mono), monospace; font-size: 12px; color: #d4b66e; }
 .competition-result p { color: #a4a49a; font-size: 14px; line-height: 1.7; margin-top: 5px; }
 .competition-gallery-photo { position: relative; aspect-ratio: 4/3; background: #181a14; overflow: hidden; }
-.competition-gallery-photo > img { filter: saturate(.7); }
 .gallery-footer { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 16px; }
 .gallery-footer figcaption { font-size: 14px; line-height: 1.5; }
 .gallery-footer figcaption > span { display: block; font-family: var(--font-mono), monospace; font-size: 12px; color: #b5a16c; margin-bottom: 6px; }
@@ -262,7 +260,7 @@
 .people-copy > p { font-size: 16px; line-height: 1.75; color: #abada0; margin-block: 25px; max-width: 395px; }
 .recruitment-note { display: block; font-size: 12px; color: #aaa99c; margin-top: 13px; }
 .people-photo { position: relative; min-height: 410px; height: 100%; }
-.people-photo img { object-position: 50% 45%; filter: saturate(.7); }
+.people-photo img { object-position: 50% 45%; }
 .people-photo figcaption { position: absolute; inset: auto 0 0; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 60px 22px 22px; background: linear-gradient(transparent, #0a0a09c9); font-size: 14px; }
 .people-photo figcaption > span:last-child { font-family: var(--font-mono), monospace; font-size: 12px; color: #cecdc2; }
 .join-values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 52px; border-top: 1px solid #ffffff24; padding-top: 30px; }
