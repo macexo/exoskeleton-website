@@ -50,7 +50,7 @@ export const SOCIAL_LINKS = [
 
 /** Typed once so the filename (which contains spaces) is never retyped. */
 export const SPONSORSHIP_PACKAGE =
-  "/McMaster Exoskeleton Sponsorship Package 2026_2027.pdf";
+  "/McMaster Exoskeleton Sponsorship Proposal 2026_2027.pdf";
 
 /**
  * Per-route metadata. Every page used to inherit the layout's single Open Graph
